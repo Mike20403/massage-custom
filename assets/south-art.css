@@ -1,0 +1,26 @@
+/* Common text controls & accessibility only. Each room owns its layout. */
+:root{--sans:'Helvetica Neue',Arial,'Apple SD Gothic Neo',sans-serif;--mono:'SFMono-Regular',Menlo,monospace;--hairline:color-mix(in srgb,currentColor 25%,transparent)}
+body{overflow-wrap:anywhere}body :is(div,figure,article,section,aside){min-width:0}
+nav,header,.links{display:flex;align-items:center;gap:clamp(12px,2.5vw,46px)}
+nav,header,.links,.copy{font-size:14px;font-weight:500}
+nav a,header a,.links>*{display:inline-flex;gap:7px;align-items:center;min-height:44px}
+header{justify-content:space-between}
+[data-save]{height:44px;width:40px;display:inline-grid;place-items:center}
+h1,h2,h3{line-height:1.22;letter-spacing:-.04em;text-wrap:balance}
+h2{font-size:clamp(28px,3vw,65px);margin-bottom:.65em}
+h3{font-size:clamp(21px,2.1vw,42px);margin-bottom:.5em}
+p a{text-decoration:underline;text-underline-offset:4px}
+p{line-height:1.8;letter-spacing:-.014em}address{font:500 clamp(20px,2vw,38px)/1.38 var(--sans);letter-spacing:-.022em;margin:1em 0 .35em}
+.links{flex-wrap:wrap}.links>*,.copy{border-bottom:1px solid var(--hairline)}
+.copy{padding:10px 3px}.fields{display:flex;align-items:end;flex-wrap:wrap;gap:10px;margin-block:1.5em}
+.fields label{font-size:13px;display:grid;gap:6px;flex:1 1 130px;min-width:0}select,input{display:block;min-width:0;max-width:100%;width:100%;font:500 17px var(--sans);padding:12px 10px;color:inherit;background-color:transparent;border:1px solid var(--hairline);border-radius:0;min-height:48px}
+input::-webkit-calendar-picker-indicator{background-color:#fff9;border-radius:2px}
+option{color:#191815}output{display:block;white-space:pre-line;font-weight:600;font-size:clamp(17px,1.45vw,28px);line-height:1.55}
+#question{font-size:clamp(18px,1.65vw,32px);line-height:1.55;letter-spacing:-.025em;margin-block:1.25em}
+.sources{font-size:14px;display:flex;align-items:start;justify-content:space-between;gap:16px;border-top:1px solid var(--hairline);padding:14px var(--pad);flex-wrap:wrap}
+.sources details{max-width:46em;border:none}.sources a{display:block;padding:8px 0;text-decoration:underline;text-underline-offset:4px}
+.sources summary{padding:8px 0}.sources p{font-size:13px}.sources summary:after{font-size:18px}
+@media(max-width:700px){body{font-size:15px}header,nav{font-size:13px}.actions>*{min-height:48px}.sources{font-size:13px}.sources details{flex:1 1 220px}header [data-symbol] svg{width:19px;height:19px}}
+@media(scripting:none){[data-save],[data-copy],.calc,.enhance,.photo:after{display:none!important}.photo{cursor:default}}
+/* Keep rotated ticket backings and the striped canopy inside the viewport. */
+body:is(.phung,.berry) main{overflow-x:clip}

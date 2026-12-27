@@ -1,0 +1,26 @@
+/* Touch and small-screen adjustments shared by venue editions. */
+@media(max-width:850px),(pointer:coarse){
+ body[data-venue]{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ body[data-venue] :is(select,input:not([type=checkbox],[type=radio],[type=range])){font-size:16px!important;min-height:44px;min-width:0;max-width:100%}
+ body[data-venue] input[type=range]{min-height:40px}
+ body[data-venue] label:has(input[type=checkbox]),body[data-venue] label:has(input[type=radio]){min-height:40px;align-content:center}
+ body[data-venue] :is([data-save],.actions button,.actions a,[data-copy],[data-note],.choose button,.expand,.enhance,.swap){min-height:44px}
+ body[data-venue] [data-save]{min-width:40px}
+ body[data-venue] :is(footer a,header>a,nav a,.trip-head a,.route-source a,.revise,.quick){min-height:40px;align-content:center}
+ body[data-venue] :is(header nav a,footer a,.acts a,.trip-head a,.route-source a){padding-block:8px}
+ body[data-venue] .route-source a{overflow-wrap:anywhere}
+ body[data-venue] .actions{row-gap:12px}
+ body[data-venue] footer{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+ body[data-venue] dialog button{top:calc(env(safe-area-inset-top) + 12px);right:calc(env(safe-area-inset-right) + 12px)}
+ body[data-venue] dialog[open]{overscroll-behavior:contain}
+ body[data-venue=redswing] .acts{padding-block:4px;gap:1vw}
+ body[data-venue=redswing] .acts a{display:grid;place-items:center;min-height:44px;padding-inline:2px}
+ body[data-venue=redswing] .crop button{min-height:44px}
+ body[data-venue=redswing] #extras label{display:inline-flex;align-items:center;gap:5px}
+ body[data-venue=redswing] #extras input{width:18px;height:18px}
+ body[data-venue=newsakura] .curtain{touch-action:pan-y pinch-zoom}
+}
+@media(hover:none){
+ body[data-venue] .photo:hover img{transform:none}
+ body[data-venue] button:hover,body[data-venue] a:hover{opacity:1}
+}

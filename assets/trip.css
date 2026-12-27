@@ -1,0 +1,79 @@
+#route.trip-guide{position:relative;isolation:isolate;grid-column:1/-1;display:block;max-width:1500px;width:100%;margin:auto;padding:clamp(60px,8vw,128px) var(--pad,6vw);line-height:1.6;text-align:left;letter-spacing:normal;word-break:keep-all;overflow-wrap:anywhere;--line:color-mix(in srgb,currentColor 29%,transparent)}
+#route .trip-head,#route .speak{display:flex;justify-content:space-between;align-items:center;gap:2em}
+#route .trip-head{margin-bottom:42px}
+#route .trip-head h2{margin:12px 0 0;font:inherit;font-weight:600;font-size:clamp(26px,3vw,48px);line-height:1.25;color:inherit;letter-spacing:-.047em}
+#route small,#route .route-source{display:block;font:500 12px/1.6 system-ui,sans-serif;letter-spacing:.065em;opacity:.85}
+#route a{font:500 14px/1.6 system-ui,sans-serif;display:inline-block;flex-shrink:0;color:inherit;text-decoration:underline;text-underline-offset:5px}
+#route .waypoint{position:relative;padding:26px 22px 28px 0;border-top:1px solid var(--line);scroll-margin-top:76px}
+#route .waypoint strong{display:block;font-size:clamp(18px,1.48vw,24px);line-height:1.45;letter-spacing:-.035em;margin:14px 0;font-weight:600}
+#route p,#noteExtra{position:static;display:block;max-width:69ch;margin:0;font:400 16px/1.82 system-ui,sans-serif;letter-spacing:-.022em;opacity:1;color:inherit}
+#route .speak{border-block:1px solid var(--line);padding:36px 0;gap:5%}
+#route #vietnamese{font-size:clamp(21px,2.1vw,32px);line-height:1.4;margin:12px 0;word-break:normal;max-width:48ch}
+#route .speech-tools{display:grid;gap:10px;flex:none}
+#route button{position:static;transform:none;display:block;min-height:46px;height:auto;width:auto;margin:0;padding:12px 18px;background:transparent;border:1px solid var(--line);color:inherit;font:500 14px/1.5 system-ui,sans-serif;letter-spacing:normal;white-space:normal}
+#route button:hover,#route button[aria-pressed=true]{border-color:currentColor;background:color-mix(in srgb,currentColor 10%,transparent)}
+#route .route-source{margin-top:18px;text-align:right}
+#route .route-source a{font-size:12px}
+#noteExtra{margin:12px 0;padding:8px 16px;border-left:2px solid;grid-column:1/-1}
+#noteExtra[hidden]{display:none}
+#route .trip-head h2{max-width:24em;text-wrap:balance}
+#route .route-mark{font:italic clamp(32px,4.6vw,84px)/1.17 var(--serif);letter-spacing:-.045em;max-width:21ch;margin:0 0 24px}
+#route .return-tool{font-weight:600;font-size:16px;min-height:44px;padding:12px 0;margin:0 0 20px;text-decoration-thickness:1px}
+#route .proof-note{padding:26px clamp(18px,3vw,46px);border-left:3px solid currentColor;margin:24px 0 38px;scroll-margin-top:76px;background:color-mix(in srgb,currentColor 5%,transparent)}
+#route .proof-note strong{display:block;font-size:clamp(19px,1.65vw,27px);line-height:1.5;margin-bottom:14px}
+#route .proof-note a{font-size:13px;padding:14px 0 0;overflow-wrap:anywhere}
+#route :is(.travel-pair,.hotel-map,.split-bill,.time-dial,.interpreter,.versus,.street-strip){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5%}
+#route .waypoint{padding:20px 0 26px}
+#route .waypoint strong{margin:0 0 10px}
+#route .street-strip{grid-template-columns:2fr 3fr;border-block:1px solid var(--line);align-items:center;padding-top:24px;margin-bottom:36px}
+#route .street-strip .route-mark{font:700 clamp(34px,5vw,92px)/1.04 system-ui;letter-spacing:-.06em}
+#route .street-strip .trip-head{margin-bottom:10px}
+#route.sign-guide .speak{border:0;background:color-mix(in srgb,currentColor 6%,transparent);padding:4%;margin:16px 0 36px}
+#route .trip-line{display:grid;grid-template-columns:1fr 1fr;gap:5%;margin:40px 0 14px}
+#route .trip-line .route-mark{grid-column:1/-1}
+#route .trip-line .waypoint{border:0;padding-left:28px}
+#route .trip-line .waypoint:before{position:absolute;content:"";width:11px;height:11px;border:2px solid;border-radius:50%;left:0;top:28px}
+#route .trip-line .waypoint:nth-child(2):after{content:"→";position:absolute;right:-5%;top:10px;font-size:30px}
+#route .time-dial>div:first-child{align-self:start;text-align:center;padding:10% 0}
+#route .time-dial .route-mark{font:400 clamp(46px,7vw,106px)/1.12 Georgia;letter-spacing:-.045em;font-variant-numeric:tabular-nums;margin-inline:auto}
+#route.clock-guide .travel-pair{margin-top:32px}
+#route .account{padding:6%;border-block:4px double var(--line)}
+#route .account .route-mark{font:600 22px/1.4 ui-monospace,monospace}
+#route .account .waypoint{border-top-style:dashed}
+#route .split-bill .speak{display:block;border-bottom:0}
+#route .split-bill .speech-tools{margin-top:24px}
+#route .todo{display:grid;grid-template-columns:48px 1fr;gap:20px;align-items:start;max-width:960px;margin:auto}
+#route .todo button{padding:0 8px;margin-top:16px;font-size:24px;border:0}
+#route .todo:has([aria-pressed=true]) strong{text-decoration:line-through;text-decoration-thickness:1px}
+#route .todo .waypoint{display:grid;grid-template-columns:1fr 2fr;gap:5%}
+#route.pack-guide .route-mark{font:500 15px/1.6 system-ui;display:inline-block;margin-right:1em}
+#route .hotel-map .waypoint{border-top:0;border-left:1px solid var(--line);padding:0 0 32px 36px}
+#route .hotel-map .waypoint:before{content:'';position:absolute;left:-6px;top:6px;width:10px;height:10px;background:currentColor;transform:rotate(45deg)}
+#route .hotel-map .route-mark{padding:16px 22px;border:1px solid;display:inline-block;font-style:normal;font-size:clamp(22px,3vw,42px)}
+#route .interpreter{margin-top:46px}
+#route.voice-guide #vietnamese{font-size:clamp(26px,3.6vw,64px);line-height:1.25;max-width:32ch}
+#route.voice-guide .route-mark,#route.party-guide .route-mark{font:600 16px/1.6 system-ui;letter-spacing:0}
+#route .together{border-left:1px solid var(--line);padding-left:8%}
+#route .versus{border-block:1px solid;position:relative;gap:10%;margin-bottom:24px}
+#route .versus:after{position:absolute;content:'↔';font-size:29px;top:50%;left:50%;transform:translate(-50%,-50%)}
+#route .versus .waypoint{border:0}
+#route .versus strong{font-size:clamp(21px,2.3vw,38px)}
+#route .waypoint:target,#route .proof-note:target{outline:1px solid var(--line);outline-offset:6px}
+@media(max-width:900px){
+#route.trip-guide{padding:56px 6%}
+#route :is(.travel-pair,.time-dial,.hotel-map,.split-bill,.interpreter,.trip-head,.speak,.street-strip,.todo .waypoint){display:block}
+#route .travel-pair .together{padding:0;border:0}
+#route .time-dial>div:first-child{padding:0}
+#route .speech-tools{margin-top:24px}
+#route .route-source{text-align:left}
+#route .waypoint{padding-right:0}
+#route .trip-line{display:block}
+#route .trip-line .waypoint:nth-child(2):after{content:'';border-left:1px solid var(--line);left:7px;top:43px;height:calc(100% - 15px)}
+#route .speak{margin-block:20px}
+#route .todo{grid-template-columns:38px 1fr;gap:12px}
+#route .versus{grid-template-columns:1fr;gap:0}
+#route .versus:after{display:none}
+#route .versus .waypoint+.waypoint{border-top:1px solid var(--line)}
+#route .street-strip{border-bottom:0;padding-top:18px;margin-bottom:12px}
+#route .hotel-map .waypoint{padding-left:23px}
+}

@@ -1,0 +1,59 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+:root{--serif:Georgia,'AppleMyungjo',Batang,serif;--pad:clamp(24px,6vw,140px);--hair:color-mix(in srgb,currentColor 27%,transparent)}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+a,button,input,select{font:inherit;letter-spacing:inherit;color:inherit}
+a{text-decoration:none}
+button,a,summary{cursor:pointer;touch-action:manipulation}
+button{border:0;padding:0;background:none}
+button,a{transition:opacity .2s,background-color .28s,color .3s}
+button:hover,a:hover{opacity:.8}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #fc875a;outline-offset:5px}
+img{display:block;width:100%;object-fit:cover}
+svg{flex:none;vertical-align:middle}
+.kicker{font:550 11px/1.55 'Helvetica Neue',Arial,sans-serif;letter-spacing:.21em;text-transform:uppercase}
+[data-symbol] svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4}
+.topper,.topper nav,.topper a,.jump,.actions,.handle{display:flex;align-items:center;gap:10px}
+.topper{position:relative;z-index:4;justify-content:space-between;padding:0 clamp(20px,4.4vw,130px);height:84px;font-size:14px}
+.topper nav{gap:clamp(20px,3vw,70px)}
+.topper button{width:42px;height:42px;display:grid;place-items:center;border:1px solid #96928b75;border-radius:50%}
+[data-save][aria-pressed=true] svg{fill:currentColor}
+.jump{width:fit-content;gap:30px;border-bottom:1px solid;padding:9px 0;font-size:15px}
+.jump span{transition:transform .4s}
+.jump:hover span{transform:translateY(4px)}
+.photo{display:block;position:relative;width:100%;overflow:hidden;isolation:isolate}
+.photo:after{content:"＋";font:normal 23px/1 Arial;display:grid;place-items:center;position:absolute;bottom:14px;right:14px;color:#fff;width:40px;height:40px;border-radius:50%;background:#131515a6;border:1px solid #ffffff80}
+.photo img{transition:transform 1.3s}
+.photo:hover img{transform:scale(1.035)}
+.photo:hover{opacity:1}
+.fine,figcaption{font-size:13px;line-height:1.7;opacity:.83;margin-top:14px}
+small a,.fine a,details a{text-decoration:underline;text-underline-offset:4px}
+.actions{flex-wrap:wrap;gap:10px}
+.actions>*{padding:12px 24px;display:inline-flex;align-items:center;gap:16px;justify-content:center;font-size:15px;font-weight:600;border:1px solid}
+.actions a{background:#ffe044;color:#19191a;border-color:#ffe044}
+details{border-bottom:1px solid color-mix(in srgb,currentColor 25%,transparent);padding-block:4px}
+summary{padding:18px 0;display:flex;justify-content:space-between;align-items:center;gap:20px;list-style:none;font-weight:600}
+summary:after{content:"+";font:23px/1 Arial}
+summary::-webkit-details-marker{display:none}
+details[open] summary:after{content:"−"}
+details p{padding:0 6% 20px 0}
+dialog{padding:0;color:#fff;background:#0f0f0f;border:none;width:100%;max-width:100%;max-height:100%;height:100dvh}
+dialog img{height:100%;object-fit:contain}
+dialog button{position:fixed;right:20px;top:20px;width:46px;height:46px;border-radius:50%;background:#161616a6;border:1px solid #fff;font-size:22px}
+dialog::backdrop{background:black}
+body:has(dialog[open]){overflow:hidden}
+footer{display:flex;align-items:center;justify-content:space-between;padding:28px var(--pad);font-size:14px;gap:16px;border-top:1px solid #a198854a}
+footer a{display:flex;gap:8px;align-items:center}
+@keyframes arrive{from{opacity:.01;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(max-width:700px){
+.topper{height:66px;font-size:13px}.topper nav{gap:15px}.topper button{width:36px;height:36px}
+.topper>a{gap:4px}.topper nav .wide{display:none}
+.actions>*{padding:12px 14px;gap:7px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+@media(prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ ::view-transition-new(root){animation:arrive .45s both}
+}
